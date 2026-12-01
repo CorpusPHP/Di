@@ -24,7 +24,7 @@
 		"phpunit/phpunit": "~9.0",
 		"friendsofphp/php-cs-fixer": "^3.95",
 		"squizlabs/php_codesniffer": "^4.0",
-		"corpus/coding-standard": "^0.10.0"
+		"corpus/coding-standard": "^0.10.1"
 	},
 	"autoload": {
 		"psr-4": {
